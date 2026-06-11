@@ -1,0 +1,23 @@
+# Reading an Earnings Report
+
+A plain-language reference on how to read a company's earnings report: what the three financial statements show, the headline numbers that matter, how results are judged against expectations, and what actually moves a stock when earnings come out. It is meant to make a dense quarterly filing legible to a non-specialist.
+
+## The core idea
+
+An earnings report tells you how a company performed over a period through three statements, the income statement, the balance sheet, and the cash flow statement, plus management's outlook. The headline figures are revenue (total sales) and earnings per share (profit divided by shares), which the market compares against analyst expectations. A result above expectations is a beat and below is a miss, but the stock's reaction often hinges as much on guidance, margins, and the trend versus prior periods as on the headline number itself. Reading a report well means looking past the single number to what it reveals about the business.
+
+## What is inside
+
+- `01-the-three-statements.md` income, balance sheet, and cash flow.
+- `02-revenue-eps-and-guidance.md` the headline numbers and the outlook.
+- `03-beats-and-misses.md` results versus expectations.
+- `04-margins-and-trends.md` margins, and YoY versus QoQ comparisons.
+- `05-what-moves-the-stock.md` why the price reacts as it does.
+
+## The stance
+
+This reference explains how to read and interpret an earnings report. It is educational and factual. It is owned by an operator who is not a financial advisor, and nothing here is financial advice or a recommendation to buy or sell any specific stock.
+
+## License
+
+MIT. Copyright 0xelitesystem 2026.
