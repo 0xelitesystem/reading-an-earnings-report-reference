@@ -8,15 +8,19 @@ An earnings report tells you how a company performed over a period through three
 
 ## What is inside
 
-- `01-the-three-statements.md` income, balance sheet, and cash flow.
-- `02-revenue-eps-and-guidance.md` the headline numbers and the outlook.
-- `03-beats-and-misses.md` results versus expectations.
-- `04-margins-and-trends.md` margins, and YoY versus QoQ comparisons.
-- `05-what-moves-the-stock.md` why the price reacts as it does.
+- [01-the-three-statements.md](01-the-three-statements.md) income, balance sheet, and cash flow.
+- [02-revenue-eps-and-guidance.md](02-revenue-eps-and-guidance.md) the headline numbers and the outlook.
+- [03-beats-and-misses.md](03-beats-and-misses.md) results versus expectations.
+- [04-margins-and-trends.md](04-margins-and-trends.md) margins, and YoY versus QoQ comparisons.
+- [05-what-moves-the-stock.md](05-what-moves-the-stock.md) why the price reacts as it does.
 
 ## The stance
 
 This reference explains how to read and interpret an earnings report. It is educational and factual. It is owned by an operator who is not a financial advisor, and nothing here is financial advice or a recommendation to buy or sell any specific stock.
+
+## More
+
+Part of a catalog of single-file browser tools and plain-language references, all MIT licensed and dependency-free: [0xelitesystem.github.io](https://0xelitesystem.github.io/). Built by [elitesystem.ai](https://elitesystem.ai).
 
 ## License
 
